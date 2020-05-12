@@ -33,4 +33,8 @@
     * Start DCSFlightpanels by clicking DCSFlightpanels.exe (in older releases) or dcsfp.exe
 
 * Configure DCSFP
-  * DCS-BIOS, if you are using DCS-BIOS then make sure the setting 
+  * DCS-BIOS, if you are using DCS-BIOS then make sure the setting _DCS-BIOS json location_ points to the correct folder. Usually the default setting is correct but if you are using DCS openbeta then you will have to change this.
+
+The small cogwheel spins when DCSFP receives data from DCS-BIOS the. 
+
+![DCS-BIOS Connection](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/connection.png)
