@@ -2,8 +2,8 @@
 * **DCSFP** is a program with which you can configure Logitech's Pro Flight Panels and Stream Deck.
 * **CTRL-Ref** (DCS-BIOS Control Reference Page) It is a Chrome Extension - can only be used from Chrome. **It is with this tool you verify that DCS-BIOS works properly. _Use it!_**
 
-* Installation of DCS-BIOS
-  * Download
+* **Installation of DCS-BIOS**
+  * **Download**
     * Download [DCS-BIOS](https://github.com/DCSFlightpanels/dcs-bios/releases) 
     * Select a release.
     * Click on _Assets_ to expand a list of downloadable files.
@@ -11,28 +11,28 @@
     * Unzip DCS-BIOS into a temporary location.
     * Open DCS Script folder `[drive:\Users\<username>\Saved Games\DCS\Scripts]`. Create it if it doesn't exist.
     * Copy the folder **DCS-BIOS** and the file **Export.lua** to the DCS scripts folder.
-  * Install DCS-BIOS Control Reference Page (CTRL-Ref)
+  * **Install DCS-BIOS Control Reference Page (CTRL-Ref)**
     * Install Google Chrome.
     * Activate Developer Mode : Chrome -> "Settings" -> "More Tools" -> "Extensions", and move the "Developer mode" slider      in the top right corner.
     * In the same page, click "Load unpacked extension..." and choose your `"drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc"` folder.
     * A new extension `"DCS-BIOS Control Reference Live Preview"` will be visible under "Apps".
-  * Make sure DCS-BIOS work properly using DCS-BIOS Control Reference Page.
+  * **Make sure DCS-BIOS work properly using DCS-BIOS Control Reference Page.**
     * Start a mission in DCS.
     * Open CTRL-Ref from Apps in Chrome.
     * Choose the correct module in the top drop down box.
     * Choose a familiar control from the drop down that says "Show All".
     * Change the control in the cockpit and verify you see the change in CTRL-Ref. Change the control from CTRL-Ref and verify you see the change in the cockpit.
-* Installation of DCSFP
-  * Download
+* **Installation of DCSFP**
+  * **Download**
     * Go to downloads page and select a [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCSFlightpanels_x64_x.x.xx}.zip.
     * Unzip DCSFlightpanels into the folder of your choice
     * Start DCSFlightpanels by clicking DCSFlightpanels.exe (in older releases) or dcsfp.exe
 
-* Configure DCSFP
+* **Configure DCSFP**
   * DCS-BIOS, if you are using DCS-BIOS then make sure the setting _DCS-BIOS json location_ points to the correct folder. Usually the default setting is correct but if you are using DCS openbeta then you will have to change this.
 
-The small cogwheel spins when DCSFP receives data from DCS-BIOS the. 
+The small cogwheel spins when DCSFP receives data from DCS-BIOS. 
 
 ![DCS-BIOS Connection](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/connection.png)
