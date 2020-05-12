@@ -1,5 +1,3 @@
-# Installation of DCS-BIOS and DCSFlightpanels (DCSFP)
-
 * **DCS-BIOS** is a tool that exports data from DCS simulation engine. 
 * **DCSFP** is a program with which you can configure Logitech's Pro Flight Panels and Stream Deck.
 * **CTRL-Ref** (DCS-BIOS Control Reference Page) It is a Chrome Extension - can only be used from Chrome. **It is with this tool you verify that DCS-BIOS works properly. _Use it!_**
