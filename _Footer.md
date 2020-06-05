@@ -1,5 +1,5 @@
-<p align="center">
 ![Support us!](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/support_dcsflightpanels2.png)
+<br/>
 [Support DCSFP](https://www.paypal.me/jerkerdahlblom)
+<br/>
 [Support DCSFP DCS-BIOS](https://www.paypal.me/FPDCSBIOS)
-</p>
