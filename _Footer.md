@@ -1,4 +1,4 @@
-![Support us!](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/support_dcsflightpanels2.png)
+![Support us!](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/support_dcsflightpanels2.png =100x)
 <br/>
 [Support DCSFP](https://www.paypal.me/jerkerdahlblom)
 <br/>
