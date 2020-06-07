@@ -3,3 +3,6 @@
 [Support DCSFP](https://www.paypal.me/jerkerdahlblom)
 <br/>
 [Support DCSFP DCS-BIOS](https://www.paypal.me/FPDCSBIOS)
+
+_With your support, were able to buy new Planes.
+To add them to the Project you have supported._
