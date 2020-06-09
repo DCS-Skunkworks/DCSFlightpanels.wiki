@@ -4,5 +4,4 @@
 <br/>
 [Support DCSFP DCS-BIOS](https://www.paypal.me/FPDCSBIOS)
 
-_With your support, were able to buy new Planes.
-To add them to the Project you have supported._
+_With your support, we're able to buy new planes (DCS modules) or hardware, thus making them work with these two projects._
