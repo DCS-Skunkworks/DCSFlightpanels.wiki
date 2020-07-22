@@ -1,10 +1,10 @@
-If you have Problems with Flightpanels / BIOS here some steps:
+**If you have Problems with Flightpanels / BIOS here some steps:**
 
 * lastest BIOS / Flightpanel versions ?
 
 ***
-BIOS Side
-***
+**BIOS Side**
+
 * If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry
 
 * To check Bios is working: delete the files in the Json Folder. ( usually: ....\Saved Games\DCS\Scripts\DCS-BIOS\doc\json)
@@ -17,9 +17,9 @@ BIOS Side
   Start an flight and take control of any Plane
 
 ***
-Flightpanel Side
-***
+**Flightpanel Side**
+
 * Delete the old Userfiles from previous Flightpanel Versions (instruction can find in settings)
 * Make the USB Power Management fix
 * Make sure that the path in the Settings, points to your Json folder of BIOS
-
+***
