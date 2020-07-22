@@ -3,9 +3,10 @@
 
 ### Example (error):
 1. Using DCS open beta
-2. Using DCS module F-18C
-3. In air, toggling DCS-BIOS / key "xyz" causes an error saying "ABCDEF"
-4. Same problem can not be found when using DCS official release
+2. Using BIOS Version Release / Master Branch / Hub ...
+3. Using DCS module F-18C
+4. In air, toggling DCS-BIOS / key "xyz" causes an error saying "ABCDEF"
+5. Same problem can not be found when using DCS official release
 
 And please submit your profiles (*.bindings) too, it helps to use them when searching for the problem.
 
