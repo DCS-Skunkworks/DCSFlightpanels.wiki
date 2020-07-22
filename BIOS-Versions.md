@@ -1,6 +1,6 @@
 # DCS-BIOS Flightpanels fork
 
-_is based on the older 0.7 versions ok the original DCS-BIOS._
+_this is based on the older 0.7 versions of the original DCS-BIOS from [FSF]Ian._
 
 ## There a 2 release states:
 **Release:** Latest release, compatible to the stable version of DCS-World
