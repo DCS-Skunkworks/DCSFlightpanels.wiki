@@ -8,6 +8,8 @@ _this is based on the older 0.7 versions of the original DCS-BIOS from [FSF]Ian.
 **Master branch:** WIP Version, compatible to the Beta version of DCS-World 
 _(expect Errors and start a Flight before Programming, to update the json Files)_
 
+***
+
 # DCS-BIOS HUB
 
 "not in active development / outdated"
