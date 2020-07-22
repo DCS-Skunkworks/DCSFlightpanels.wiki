@@ -5,7 +5,8 @@ _is based on the older 0.7 versions ok the original DCS-BIOS._
 ## There a 2 release states:
 **Release:** Latest release, compatible to the stable version of DCS-World
 
-**Master branch:** WIP Version, compatible to the Beta version of DCS-World _(expect Errors and start a Flight before Programming, to update the json Files)_
+**Master branch:** WIP Version, compatible to the Beta version of DCS-World 
+_(expect Errors and start a Flight before Programming, to update the json Files)_
 
 # DCS-BIOS HUB
 
