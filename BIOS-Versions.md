@@ -9,6 +9,6 @@ _is based on the older 0.7 versions ok the original DCS-BIOS._
 
 # DCS-BIOS HUB
 
-"not in active development"
+"not in active development / outdated"
 Latest DCS-BIOS version from [FSF]Ian.
 - Easier Install (EXE installer)
