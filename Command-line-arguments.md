@@ -1,7 +1,7 @@
 # Following command line arguments are supported
 
 * _-StartMinimized_
-* _-OpenProfile_=<path and name of profile>
+* _-OpenProfile=_<path and name of profile>
 * _-NoStreamDeck_
 
 
