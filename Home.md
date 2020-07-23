@@ -1,4 +1,5 @@
 * [Installation](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation)
+* [Command line arguments](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Command-line-arguments)
 * [Troubleshooting](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)
 * [Binding Alt & Alt Gr](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Binding-keys-Alt-&-AltGr)
 * [DCS-BIOS Versions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/BIOS-Versions)
