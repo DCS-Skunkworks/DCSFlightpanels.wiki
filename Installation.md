@@ -36,3 +36,5 @@
 The small cogwheel spins when DCSFP receives data from DCS-BIOS. 
 
 ![DCS-BIOS Connection](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/connection.png)
+
+**If it will no work you can find Help [here](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)**
