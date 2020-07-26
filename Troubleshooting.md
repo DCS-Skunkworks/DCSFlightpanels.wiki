@@ -22,10 +22,10 @@ _some programms causes problems with BIOS her is an example of an export.lua wit
 ***
 ## **BIOS Side**
 
-* If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry (see above) and use the modified
+* If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry _(see above)_ and use the **modified**
 Raygun.lua by [BenqEnobe](https://github.com/matt-cahill/DCS_config/blob/master/Scripts/DCS-raygun.lua)
 
-* To check Bios is working: delete the files in the Json Folder. ( usually: ....\Saved Games\DCS\Scripts\DCS-BIOS\doc\json)
+* To check Bios is working: delete the files in the Json Folder. _(usually: ....\Saved Games\DCS\Scripts\DCS-BIOS\doc\json)_
  after you start an flight and take control of the airplane, all files should rewrite and all files are back again
 
 * Also test with the refpage/ live preview that BIOS is working and you can "play" with some switches. 
