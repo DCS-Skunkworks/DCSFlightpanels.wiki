@@ -39,5 +39,5 @@ Raygun.lua by [BenqEnobe](https://github.com/matt-cahill/DCS_config/blob/master/
 
 * Delete the old Userfiles from previous Flightpanel Versions (instruction can find in settings)
 * Make the USB Power Management fix
-* Make sure that the path in the Settings, points to your Json folder of BIOS
+* Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
 ***
