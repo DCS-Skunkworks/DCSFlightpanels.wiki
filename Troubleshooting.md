@@ -1,11 +1,29 @@
-**If you have Problems with Flightpanels / BIOS here some steps:**
+# **If you have Problems with Flightpanels / BIOS here some steps:**
 
 * lastest BIOS / Flightpanel versions ?
 
 ***
-**BIOS Side**
+## **export.lua**
 
-* If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry
+_some programms causes problems with BIOS her is an example of an export.lua with some programs and the **ORDER it have to be loaded**:_
+
+`local dcsHl=require('lfs');dofile(dcsHl.writedir()..'Scripts\\Helios\\HeliosExport.lua')`
+
+`local dcsRg=require('lfs');dofile(dcsRg.writedir()..[[Scripts\DCS-raygun.lua]])`
+
+`dofile(lfs.writedir()..[[Scripts\DCS-BIOS\BIOS.lua]])`
+
+`local vaicomlfs=require('lfs');dofile(vaicomlfs.writedir()..[[Scripts\VAICOMPRO\VAICOMPRO.export.lua]])`
+
+`local Tacviewlfs=require('lfs');dofile(Tacviewlfs.writedir()..'Scripts/TacviewGameExport.lua')`
+
+`pcall(function() local dcsSr=require('lfs');dofile(dcsSr.writedir()..[[Mods\Services\DCS-SRS\Scripts\DCS-SimpleRadioStandalone.lua]]); end,nil);`
+
+***
+## **BIOS Side**
+
+* If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry (see above) and use the modified
+Raygun.lua by BenqEnobe 
 
 * To check Bios is working: delete the files in the Json Folder. ( usually: ....\Saved Games\DCS\Scripts\DCS-BIOS\doc\json)
  after you start an flight and take control of the airplane, all files should rewrite and all files are back again
@@ -17,7 +35,7 @@
   Start an flight and take control of any Plane
 
 ***
-**Flightpanel Side**
+## **Flightpanel Side**
 
 * Delete the old Userfiles from previous Flightpanel Versions (instruction can find in settings)
 * Make the USB Power Management fix
