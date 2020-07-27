@@ -40,4 +40,7 @@ Raygun.lua by [BenqEnobe](https://github.com/matt-cahill/DCS_config/blob/master/
 * Delete the old Userfiles from previous Flightpanel Versions (instruction can find in settings)
 * Make the USB Power Management fix
 * Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
+
 ***
+## **BuddyFox A-10C UFC**
+* If you using it, plug it direct into an USB Port on the PC and not in an HUB. Else the Master Caution Light wont work.
