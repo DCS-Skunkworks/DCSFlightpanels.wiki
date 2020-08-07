@@ -1,11 +1,11 @@
-# **If you have Problems with Flightpanels / BIOS here some steps:**
+# **If you have problems with DCSFlightpanels (DCSFP) / BIOS look below for some tips:**
 
-* lastest BIOS / Flightpanel versions ?
+* Are you using latest BIOS / DCSFP versions ?
 
 ***
 ## **export.lua**
 
-_some programms causes problems with BIOS her is an example of an export.lua with some programs and the **ORDER it have to be loaded**:_
+_There are some instances where there will be conflicts between BIOS and other custom software and to resolve these it is very important to have the **correct order in which the various programs are called from the export.lua**.:_
 
     local dcsHl=require('lfs');dofile(dcsHl.writedir()..'Scripts\\Helios\\HeliosExport.lua')
 
@@ -35,7 +35,7 @@ Raygun.lua by [BenqEnobe](https://github.com/matt-cahill/DCS_config/blob/master/
   Start an flight and take control of any Plane
 
 ***
-## **Flightpanel Side**
+## **DCSFlightpanel Side**
 
 * Delete the old Userfiles from previous Flightpanel Versions (instruction can find in settings)
 * Make the USB Power Management fix
