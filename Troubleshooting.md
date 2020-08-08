@@ -5,7 +5,7 @@
 ***
 ## **export.lua**
 
-_There are some instances where there will be conflicts between BIOS and other custom software and to resolve these it is very important to have the **correct order in which the various programs are called from the export.lua**.:_
+_There are some instances where there will be conflicts between BIOS and other custom software and to resolve these it is very important to have the **correct order in which the various programs are called from the export.lua**:_
 
     local dcsHl=require('lfs');dofile(dcsHl.writedir()..'Scripts\\Helios\\HeliosExport.lua')
 
@@ -37,7 +37,7 @@ Raygun.lua by [BenqEnobe](https://github.com/matt-cahill/DCS_config/blob/master/
 ***
 ## **DCSFlightpanel Side**
 
-* Delete the old Userfiles from previous Flightpanel Versions (instruction can find in settings)
+* Delete the old user files from previous DCSFlightpanels versions (instruction can find in settings)
 * Make the USB Power Management fix
 * Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
 
