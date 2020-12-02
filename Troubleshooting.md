@@ -25,7 +25,7 @@ _There are some instances where there will be conflicts between BIOS and other c
 * If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry _(see above)_ and use the latest Version of
 Raygun.
 
-* To check Bios is working: delete the files in the Json Folder. _(usually: `[drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc\json]`
+* To check Bios is working: delete the files in the Json Folder. `[drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc\json]`
  after you start an flight and take control of the airplane, all files should rewrite and all files are back again
 
 * Also test with the refpage/ live preview that BIOS is working and you can "play" with some switches. 
