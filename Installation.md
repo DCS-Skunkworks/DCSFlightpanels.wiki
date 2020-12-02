@@ -22,6 +22,10 @@
     * Choose the correct module in the top drop down box.
     * Choose a familiar control from the drop down that says "Show All".
     * Change the control in the cockpit and verify you see the change in CTRL-Ref. Change the control from CTRL-Ref and verify you see the change in the cockpit.
+  * **Update DCS-BIOS**
+    * **Dont override the old folder with the new download!**
+    * Delete the DCS-BIOS folder in `[drive:\Users\<username>\Saved Games\DCS\Scripts]`.
+    * Paste the new one in
 * **Installation of DCSFP**
   * **Download**
     * Go to downloads page and select a [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
