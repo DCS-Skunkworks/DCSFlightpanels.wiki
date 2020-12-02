@@ -28,7 +28,7 @@ Raygun.
 * To check Bios is working: delete the files in the Json Folder. `[drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc\json]`
  after you start an flight and take control of the airplane, all files should rewrite and all files are back again
 
-* Also test with the refpage/ live preview that BIOS is working and you can "play" with some switches. 
+* Also test with the **CTRL-Ref** (DCS-BIOS Control Reference Page) that BIOS is working and you can "play" with some switches. 
  [Setting up the Page](https://github.com/DCSFlightpanels/dcs-bios/blob/master/README.adoc#for-setting-up-the-control-reference-page)
 
 * If the master branch not working correct, try to regenerate the Json Files. 
