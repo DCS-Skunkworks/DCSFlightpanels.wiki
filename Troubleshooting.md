@@ -34,6 +34,9 @@ Raygun.
 * If the master branch not working correct, try to regenerate the Json Files. 
   Start an flight and take control of any Plane
 
+* Hamachi can make Problems with BIOS. You can send commands but not receive Data.
+  Disable the Hamachi interface in the windows network adapters and it should work.
+
 ***
 ## **DCSFlightpanel Side**
 
