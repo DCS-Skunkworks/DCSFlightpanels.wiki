@@ -25,8 +25,8 @@ _There are some instances where there will be conflicts between BIOS and other c
 * If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry _(see above)_ and use the latest Version of
 Raygun.
 
-* To check Bios is working: delete the files in the Json Folder. `[drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc\json]`
- after you start an flight and take control of the airplane, all files should rewrite and all files are back again
+* To check Bios is working: delete the files in the Json Folder. `drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc\json`
+after you start an flight and take control of the airplane, all files should rewrite and all files are back again
 
 * Also test with the **CTRL-Ref** (DCS-BIOS Control Reference Page) that BIOS is working and you can "play" with some switches. 
  [Setting up the Page](https://github.com/DCSFlightpanels/dcs-bios/blob/master/README.adoc#for-setting-up-the-control-reference-page)
@@ -41,6 +41,8 @@ Raygun.
 ## **DCSFlightpanel Side**
 
 * Delete the old user files from previous DCSFlightpanels versions (instruction can find in settings)
+
+  _Delete all Folders in `drive:\Users\YOURNAME\AppData\Local\DCSFlightpanels`_
 * Make the USB Power Management fix
 * Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
 
