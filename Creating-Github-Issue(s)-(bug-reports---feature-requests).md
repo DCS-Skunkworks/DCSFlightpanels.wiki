@@ -3,7 +3,7 @@
 
 ### Example (error):
 1. Using DCS open beta
-2. Using BIOS Version Release 0.7.35
+2. Using Flightpanel DCS-BIOS Version Release 0.7.35
 3. Using DCS module F-18C
 4. In air, toggling DCS-BIOS / key "xyz" causes an error saying "ABCDEF"
 5. Same problem can not be found when using DCS official release
