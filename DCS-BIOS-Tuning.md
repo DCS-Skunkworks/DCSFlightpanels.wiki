@@ -1,9 +1,8 @@
 # **Tuning the Performance of DCS-BIOS**
 ***
 Open the BIOS.lua _(for stable DCS found on this path: C:\Users\ "USER"\Saved Games\DCS\Scripts\DCS-BIOS)_ with an Editor like Notepad or Notepad++
-there are the loading scripts for every plane. 
 
-Between the lines: `---Modules Start---` and `---Modules End---`
+Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane. 
 
 If you fly everytime the same modules and not all supported, you can deactivate them by putting `--` at the beginning of the line.
 
