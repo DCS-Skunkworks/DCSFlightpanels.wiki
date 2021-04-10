@@ -43,4 +43,10 @@ This causes DCS-BIOS to ignore and not process these Modules.
 Running DCS-BIOS with the minimum required files will result in less lag and better performance.
 
 To reactive the modules simply remove the `--` at the beginning of the line.
+***
+Also in BIOS.lua at Line 4 ist the `BIOSdevMode` setting
 
+* with **0** BIOS is in User Mode -> DCS-BIOS does no rewrite, just use the existing files
+
+* with **1** BIOS is in Dev mode -> every start on an flight the Json files would rewrite.
+ this is needed if you make changes in the Modul lua files.
