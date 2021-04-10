@@ -1,0 +1,41 @@
+# **Tuning the Performance of DCS-BIOS**
+***
+Open the BIOS.lua _(for stable DCS found on this path: C:\Users\"USER"\Saved Games\DCS\Scripts\DCS-BIOS)_ with an Editor like Notepad or Notepad++
+there are the loading scripts for every plane. between the lines: **_Modules Start_** and **_Modules End_**
+
+If you fly everytime the same modules and not all supportet you can deactivate them by putting **_--_** at the beginning of the line.
+here an example:
+ 
+**ALL ACTIVATED:**
+> `---------------------------------Modules Start---------------------------------------------------------------`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-4E-C.lua]]) -- ID = 6, ProperName = A-4E Skyhawk`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-10C.lua]]) -- ID = 5, ProperName = A-10C Thunderbolt/II`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-29B.lua]]) -- ID = 41, ProperName = A-29B Super Tucano`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AH-6J.lua]]) -- ID = 7, ProperName = AH-6J Littlebird`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AJS37.lua]]) -- ID = 8, ProperName = AJS-37 Viggen`
+
+***
+
+**A-10C and AH-6J DEACTIVATED:**
+> `---------------------------------Modules Start---------------------------------------------------------------`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-4E-C.lua]]) -- ID = 6, ProperName = A-4E Skyhawk`
+> 
+> `--dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-10C.lua]]) -- ID = 5, ProperName = A-10C Thunderbolt/II`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-29B.lua]]) -- ID = 41, ProperName = A-29B Super Tucano`
+> 
+> `--dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AH-6J.lua]]) -- ID = 7, ProperName = AH-6J Littlebird`
+> 
+> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AJS37.lua]]) -- ID = 8, ProperName = AJS-37 Viggen`
+
+***
+
+This causes DCS-BIOS to ignore and not process these Modules.
+The Benefit it less laggs and BIOS operate only the needed Files
+
