@@ -2,7 +2,7 @@
 * [Command line arguments](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Command-line-arguments)
 * [Troubleshooting](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)
 * [Binding Alt & Alt Gr](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Binding-keys-Alt-&-AltGr)
-* [DCS-BIOS Versions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/BIOS-Versions)
+* [DCS-BIOS Versions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Versions)
 * [DCS BIOS Arduino Library](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS--Arduino-Library)
 * [DCS BIOS Tuning](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Tuning)
 * [Stream Deck](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Stream-Deck)
