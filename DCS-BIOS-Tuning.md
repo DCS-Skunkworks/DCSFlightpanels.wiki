@@ -5,7 +5,7 @@ there are the loading scripts for every plane.
 
 Between the lines: `---Modules Start---` and `---Modules End---`
 
-If you fly everytime the same modules and not all supportet, you can deactivate them by putting `--` at the beginning of the line.
+If you fly everytime the same modules and not all supported, you can deactivate them by putting `--` at the beginning of the line.
 here an example:
  
 **ALL ACTIVATED:**
