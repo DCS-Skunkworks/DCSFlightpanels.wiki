@@ -1,7 +1,9 @@
 # **Tuning the Performance of DCS-BIOS**
 ***
 Open the BIOS.lua _(for stable DCS found on this path: C:\Users\"USER"\Saved Games\DCS\Scripts\DCS-BIOS)_ with an Editor like Notepad or Notepad++
-there are the loading scripts for every plane. between the lines: `---Modules Start---` and `---Modules End---`
+there are the loading scripts for every plane. 
+
+Between the lines: `---Modules Start---` and `---Modules End---`
 
 If you fly everytime the same modules and not all supportet, you can deactivate them by putting `--` at the beginning of the line.
 here an example:
@@ -40,5 +42,5 @@ This causes DCS-BIOS to ignore and not process these Modules.
 
 The Benefit it less laggs and BIOS operate only the needed Files
 
-The reactivate them simply remove the `--`
+The reactivate them simply remove the `--` at the beginning of the line.
 
