@@ -4,7 +4,7 @@ Open the BIOS.lua _(for stable DCS found on this path: C:\Users\ "USER"\Saved Ga
 
 Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane. 
 
-If you fly everytime the same modules and not all supported, you can deactivate them by putting `--` at the beginning of the line.
+If you not fly all supported Modules, rather only one or two. You can deactivate them by putting `--` at the beginning of the line.
 
 _Here an example:_
  
@@ -40,7 +40,7 @@ _Here an example:_
 
 This causes DCS-BIOS to ignore and not process these Modules.
 
-The Benefit it less laggs and BIOS operate only the needed Files
+The Benefit it less laggs and BIOS operate only the needed Files -> less performance needed
 
 The reactivate them simply remove the `--` at the beginning of the line.
 
