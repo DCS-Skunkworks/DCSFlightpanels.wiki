@@ -1,5 +1,6 @@
 # **Tuning the Performance of DCS-BIOS**
 ***
+## Used Modules
 Open the BIOS.lua _(for stable DCS found on this path: C:\Users\ "USER"\Saved Games\DCS\Scripts\DCS-BIOS)_ with an Editor like Notepad or Notepad++
 
 Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane. 
@@ -44,6 +45,7 @@ Running DCS-BIOS with the minimum required files will result in less lag and bet
 
 To reactive the modules simply remove the `--` at the beginning of the line.
 ***
+## DCS-BIOS DevMode
 Also in BIOS.lua at Line 4 ist the `BIOSdevMode` setting
 
 * with **0** BIOS is in User Mode -> DCS-BIOS does no rewrite, just use the existing files
