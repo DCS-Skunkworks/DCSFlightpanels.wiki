@@ -40,7 +40,7 @@ _Here an example:_
 
 This causes DCS-BIOS to ignore and not process these Modules.
 
-The Benefit it less laggs and BIOS operate only the needed Files -> less performance needed
+Running DCS-BIOS with the minimum required files will result in less lag and better performance.
 
 The reactivate them simply remove the `--` at the beginning of the line.
 
