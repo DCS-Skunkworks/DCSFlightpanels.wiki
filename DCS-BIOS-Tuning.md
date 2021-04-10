@@ -5,7 +5,7 @@ Open the BIOS.lua _(for stable DCS found on this path: C:\Users\ "USER"\Saved Ga
 Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane. 
 
 You may deactivate modules which you not fly and do not need support for by putting `--` at the beginning of the line.
-
+***
 _Here an example:_
  
 **ALL ACTIVATED:**
