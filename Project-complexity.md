@@ -1,4 +1,4 @@
-**First of all, we rely on user feedback for addressing problems (Github Issues). Anyone wanting to dive into the coding part are most welcome, just contact the people on the Discord server (DCSFlightpanels) to get help getting started.**
+**First of all, we rely on user feedback for addressing problems (Github Issues for [DCSFlightpanels](https://github.com/DCSFlightpanels/DCSFlightpanels/issues) or [Flightpanel DCS-BIOS fork](https://github.com/DCSFlightpanels/dcs-bios/issues) ). Anyone wanting to dive into the coding part are most welcome, just contact the Stuff people on the Discord server ([DCSFlightpanels](https://discord.gg/5svGwKX)) to get help getting started.**
 
 ### DCS-BIOS
 History has shown over and over again that between updates of a given DCS module some controls breaks or works only partially. There are also different studios behind these modules, each doing their thing their own way. On top of that there is open beta and the official release which at times work differently from a DCS-BIOS point of view.
