@@ -37,5 +37,8 @@ here an example:
 ***
 
 This causes DCS-BIOS to ignore and not process these Modules.
+
 The Benefit it less laggs and BIOS operate only the needed Files
+
+The reactivate them simply remove the `--`
 
