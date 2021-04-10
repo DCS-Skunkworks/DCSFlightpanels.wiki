@@ -42,5 +42,5 @@ This causes DCS-BIOS to ignore and not process these Modules.
 
 Running DCS-BIOS with the minimum required files will result in less lag and better performance.
 
-The reactivate them simply remove the `--` at the beginning of the line.
+To reactive the modules simply remove the `--` at the beginning of the line.
 
