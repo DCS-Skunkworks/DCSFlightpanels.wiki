@@ -43,7 +43,7 @@ This causes DCS-BIOS to ignore and not process these Modules.
 
 Running DCS-BIOS with the minimum required files will result in less lag and better performance.
 
-To reactive the modules simply remove the `--` at the beginning of the line.
+To reactivate the modules simply remove the `--` at the beginning of the line.
 ***
 ## DCS-BIOS DevMode
 Also in BIOS.lua at Line 4 ist the `BIOSdevMode` setting
