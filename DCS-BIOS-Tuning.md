@@ -46,7 +46,7 @@ Running DCS-BIOS with the minimum required files will result in less lag and bet
 To reactivate the modules simply remove the `--` at the beginning of the line.
 ***
 ## DCS-BIOS DevMode
-Also in BIOS.lua at line 4 it the `BIOSdevMode` setting
+Also in BIOS.lua at line 4 is the `BIOSdevMode` setting
 
 * with **0** BIOS is in User Mode -> DCS-BIOS does no rewrite, just use the existing files
 
