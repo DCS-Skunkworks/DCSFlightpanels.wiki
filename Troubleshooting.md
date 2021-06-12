@@ -48,4 +48,4 @@ after you start an flight and take control of the airplane, all files should rew
 
 ***
 ## **BuddyFox A-10C UFC**
-* If you using it, plug it direct into an USB Port on the PC and not in an HUB. Else the Master Caution Light wont work.
+* If you using it, plug it direct into an USB Port on the PC and not in an USB-HUB. Else the Master Caution Light wont work.
