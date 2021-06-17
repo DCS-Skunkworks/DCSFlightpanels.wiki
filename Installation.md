@@ -12,7 +12,7 @@
     * Open DCS Script folder `[drive:\Users\<username>\Saved Games\DCS\Scripts]` or `[drive:\Users\<username>\Saved Games\DCS.openbeta\Scripts]`. Create it if it doesn't exist.
     * Copy the folder **DCS-BIOS** and the file **Export.lua** to the DCS scripts folder.
   * **Install DCS-BIOS Control Reference Page (CTRL-Ref)**
-    * Install Google Chrome.
+    * Install Google Chrome or a Chrome based Browser (Vivaldi,...).
     * Activate Developer Mode : Chrome -> "Settings" -> "More Tools" -> "Extensions", and move the "Developer mode" slider      in the top right corner.
     * In the same page, click "Load unpacked extension..." and choose your `"drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc"` folder.
     * A new extension `"DCS-BIOS Control Reference Live Preview"` will be visible under "Apps".
