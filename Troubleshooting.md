@@ -40,10 +40,10 @@ after you start an flight and take control of the airplane, all files should rew
 ***
 ## **DCSFlightpanel Side**
 
-* Delete the old user files from previous DCSFlightpanels versions (instruction can find in settings)
+* Delete the old configuration files for previous DCSFlightpanels versions (instructions can be found in settings)
 
   _Delete all Folders in `drive:\Users\YOURNAME\AppData\Local\DCSFlightpanels`_
-* Make the USB Power Management fix
+* Disable Windows USB Power Management : [Options] => [Disable USB Power Management]  (You need run DCSFP as admin)
 * Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
 
 ***
