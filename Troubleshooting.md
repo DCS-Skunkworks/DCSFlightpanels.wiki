@@ -45,6 +45,7 @@ after you start an flight and take control of the airplane, all files should rew
   _Delete all Folders in `drive:\Users\YOURNAME\AppData\Local\DCSFlightpanels`_
 * Disable Windows USB Power Management : [Options] => [Disable USB Power Management]  (You need run DCSFP as admin)
 * Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
+* A new Plane apears in the List but with no aviable commands. Use the master branch of Flightpanel DCS-BIOS fork
 
 ***
 ## **BuddyFox A-10C UFC**
