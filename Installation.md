@@ -15,7 +15,7 @@
     * Install Google Chrome or a Chrome based Browser (Vivaldi,...).
     * Activate Developer Mode : copy in the AddressBar `chrome://extensions/`, and move the "Developer mode" slider      in the top right corner.
     * In the same page, click "Load unpacked extension..." and choose your `"drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc"` folder.
-    * A new extension `"DCS-BIOS Control Reference Live Preview"` will be visible under "Apps".
+    * A new extension `"DCS-BIOS Control Reference Live Preview"` will be visible under "Apps". `chrome://apps/`
   * **Make sure DCS-BIOS work properly using DCS-BIOS Control Reference Page.**
     * Start a mission in DCS.
     * Open CTRL-Ref from Apps in Chrome.
