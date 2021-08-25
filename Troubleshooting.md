@@ -46,7 +46,7 @@ after you start an flight and take control of the airplane, all files should rew
 * Disable Windows USB Power Management : [Options] => [Disable USB Power Management]  (You need run DCSFP as admin)
 * Make sure that the path in the Settings, points to your Json folder of BIOS in you choosen DCS version _(stable/beta)_
 * A new Plane apears in the List but with no aviable commands. Use the master branch of Flightpanel DCS-BIOS fork
-* Some readout dont match the ingame Gauges. May the valve needs some comversion => see **formular.txt** in install Folder of DCSFlightpanel
+* Some readout dont match the ingame Gauges. May the valve needs some comversion => see `formular.txt` in install Folder of DCSFlightpanel
 
 ## **BuddyFox A-10C UFC**
 * If you using it, plug it direct into an USB Port on the PC and not in an USB-HUB. Else the Master Caution Light wont work.
