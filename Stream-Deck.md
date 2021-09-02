@@ -2,13 +2,13 @@
 The Stream Deck docs are currently a work in progress
 
 ## DCSFP and Stream Deck official software
-If you have multiple Stream Deck enabled applications open at once they will fight for control of the button displays and all of the applications will respond to button presses at the same time.
+If you have multiple Stream Deck enabled applications open at once they will fight for control of the button displays and all of the Stream Deck enabled applications will respond to button presses at the same time.
 
-This results in multiple actions taking place for a single button press depending on what is configured on the button in each application.
+This results in multiple actions taking place for a single button press depending on what is configured on that button in each application.
 
-To avoid this make sure only one Stream Deck enabled app is running at once. This is likely to just be DCSFP and the Stream Deck's official software but this will also count for other 3rd party applications that have implemented Steam Deck support.
+To avoid this make sure only one Stream Deck enabled app is running at once. This is likely to just be DCSFP and the Stream Deck's official software but will also count for other 3rd party applications that have implemented Steam Deck support.
 
-If you want to run DCSFP but have another app manage your Stream Deck(s) see below.
+If you want to run DCSFP but have another app manage your Stream Deck(s) see [below](#how-to-turn-off-stream-deck-support-in-dcsfp).
 
 Note that it is not possible to manage multiple individual Stream Decks on one computer with different applications. They all must talk to the same application.
 
@@ -18,7 +18,7 @@ Some users want to use the official or other 3rd party Stream Deck software. To 
 e.g. `C:\apps\dcsflightpanels\dcsfp.exe -NoStreamDeck`
 
 ## Profile Assets
-Assets used in DCSFP Stream Deck profiles must be uniquely named
+Assets used in DCSFP Stream Deck profiles must be uniquely named.
 ### Images
 * Use images of format `.png`, `.jpg` or `.jpeg`.
 * Optimal resolution is 144x144
@@ -26,7 +26,7 @@ Assets used in DCSFP Stream Deck profiles must be uniquely named
 
 Tip: Elgato's keycreator web app can help you make some icons to get started with https://www.elgato.com/en/keycreator.
 
-This repo is highly recommended for DCS specific icons https://github.com/Togg-streamdeck/dcs.
+This repo is highly recommended for DCS specific icons: https://github.com/Togg-streamdeck/dcs.
 
 ### Sounds
 * Use sound files of format `.mp3` or `.wav`
@@ -46,11 +46,29 @@ There are 4 main action types:
 * Key Press - Simulates keyboard inputs
 * DCS-BIOS - Sends API commands directly to DCS to control switches as though you had controlled them in game with your mouse.
 * OS Command - Run a command line script or launch an application e.g. a batch file or powershell script.
-* Layer Navigation - Switch to a specified layer.
+* Layer Navigation - Switch to a specified layer. See [Layers](#layers) below.
 
 Additionally there is one meta-action which can be applied alongside the main actions.
 * Play Sound - allows sound files to be triggered when the button is pressed. The volume of the sound file playback can also be adjusted.
 
 ### Button displays
+Each button's display can be set to one of the following:
+* Static Text - Display custom text in the colour, font and background colour of your choice.
+* DCS-BIOS Decoder - Use DCS-BIOS output data to dynamically set the image and text displayed.
+* Image - Displays a chosen static image.
+
+#### DCS-BIOS Decoder
+The text and image options are fairly self explanatory but the DCS-BIOS Decoder needs a section to itself. Here you can make the button image reflect what is actually happening in game in DCS and even display real time text from cockpit displays.
 
 ### Layers
+Layers allow you to add additional pages of actions to your profile. In this way the number of actions in a profile can vastly exceed the number of physical buttons your Stream Deck has.
+
+#### Managing layers
+When you start a new profile you begin with one layer called Home. You cannot delete the Home layer.
+
+You can add and delete additional layers and clear all the buttons on a layer.
+
+Layers do not have a specific order or any intrinsic relation to each other but you can use the layer navigation button action to switch between layers. You can even switch layers on a remote stream deck at the same time.
+
+#### Switching layers
+
