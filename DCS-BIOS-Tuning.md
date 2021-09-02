@@ -3,40 +3,32 @@
 ## Used Modules
 Open the BIOS.lua _(for stable DCS found on this path: C:\Users\"USER"\Saved Games\DCS\Scripts\DCS-BIOS)_ with an editor like Notepad or Notepad++
 
-Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane. 
+Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane.
 
-You may deactivate modules which you not fly and do not need support for by putting `--` at the beginning of the line.
+You can deactivate modules which you do not fly and do not need support for by putting `--` at the beginning of the line.
 ***
-_Here an example:_
- 
-**ALL ACTIVATED:**
-> `---------------------------------Modules Start---------------------------------------------------------------`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-4E-C.lua]]) -- ID = 6, ProperName = A-4E Skyhawk`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-10C.lua]]) -- ID = 5, ProperName = A-10C Thunderbolt/II`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-29B.lua]]) -- ID = 41, ProperName = A-29B Super Tucano`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AH-6J.lua]]) -- ID = 7, ProperName = AH-6J Littlebird`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AJS37.lua]]) -- ID = 8, ProperName = AJS-37 Viggen`
+_Example:_
 
+**ALL ACTIVATED:**
+```lua
+---------------------------------Modules Start---------------------------------------------------------------
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-4E-C.lua]]) -- ID = 6, ProperName = A-4E Skyhawk
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-10C.lua]]) -- ID = 5, ProperName = A-10C Thunderbolt/II
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-29B.lua]]) -- ID = 41, ProperName = A-29B Super Tucano
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AH-6J.lua]]) -- ID = 7, ProperName = AH-6J Littlebird
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AJS37.lua]]) -- ID = 8, ProperName = AJS-37 Viggen
+```
 ***
 
 **A-10C and AH-6J DEACTIVATED:**
-> `---------------------------------Modules Start---------------------------------------------------------------`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-4E-C.lua]]) -- ID = 6, ProperName = A-4E Skyhawk`
-> 
-> `--dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-10C.lua]]) -- ID = 5, ProperName = A-10C Thunderbolt/II`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-29B.lua]]) -- ID = 41, ProperName = A-29B Super Tucano`
-> 
-> `--dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AH-6J.lua]]) -- ID = 7, ProperName = AH-6J Littlebird`
-> 
-> `dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AJS37.lua]]) -- ID = 8, ProperName = AJS-37 Viggen`
-
+```lua
+---------------------------------Modules Start---------------------------------------------------------------
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-4E-C.lua]]) -- ID = 6, ProperName = A-4E Skyhawk
+--dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-10C.lua]]) -- ID = 5, ProperName = A-10C Thunderbolt/II
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\A-29B.lua]]) -- ID = 41, ProperName = A-29B Super Tucano
+--dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AH-6J.lua]]) -- ID = 7, ProperName = AH-6J Littlebird
+dofile(lfs.writedir()..[[Scripts\DCS-BIOS\lib\AJS37.lua]]) -- ID = 8, ProperName = AJS-37 Viggen
+```
 ***
 
 This causes DCS-BIOS to ignore and not process these modules.
