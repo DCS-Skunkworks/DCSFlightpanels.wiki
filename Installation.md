@@ -1,10 +1,10 @@
-* **DCS-BIOS** is a tool that exports data from DCS simulation engine and also sends commands to the simulator. 
+* **DCS-BIOS** is a tool that exports data from DCS simulation engine and also sends commands to the simulator.
 * **DCSFP** (DCSFlightpanels) is a program with which you can configure Logitech's Pro Flight Panels and Stream Deck.
-* **CTRL-Ref** (DCS-BIOS Control Reference Page) It is a Chrome Extension - can only be used from Chrome. **It is with this tool you verify that DCS-BIOS works properly. _Use it!_**
+* **CTRL-Ref** (DCS-BIOS Control Reference Page) is a Chrome Extension - can only be used from Chrome. **It is with this tool you verify that DCS-BIOS works properly. _Use it!_**
 
 * **Installation of DCS-BIOS**
   * **Download**
-    * Download [DCS-BIOS](https://github.com/DCSFlightpanels/dcs-bios/releases) 
+    * Download [DCS-BIOS](https://github.com/DCSFlightpanels/dcs-bios/releases)
     * Select a release.
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCS-BIOS_x.x.xx.zip.
@@ -37,8 +37,8 @@
 * **Configure DCSFP**
   * DCS-BIOS, if you are using DCS-BIOS then make sure the setting _DCS-BIOS json location_ points to the correct folder. Usually the default setting is correct but if you are using DCS openbeta then you will have to change this.
 
-The small cogwheel spins when DCSFP receives data from DCS-BIOS. 
+The small cogwheel spins when DCSFP receives data from DCS-BIOS.
 
 ![DCS-BIOS Connection](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/connection.png)
 
-**If it will no work you can find Help [here](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)**
+**If you run into problems you can find troubleshooting help [here](Troubleshooting)**
