@@ -17,9 +17,11 @@ Some users want to use the official or other 3rd party Stream Deck software. To 
 
 e.g. `C:\apps\dcsflightpanels\dcsfp.exe -NoStreamDeck`
 
-## Profile Assets
+## Programming Stream Deck Profiles
+
+### Profile Assets
 Assets used in DCSFP Stream Deck profiles must be uniquely named.
-### Images
+#### Images
 * Use images of format `.png`, `.jpg` or `.jpeg`.
 * Optimal resolution is 144x144
 * Optimal aspect ratio is 1:1 other aspects will be stretched to fit.
@@ -28,10 +30,9 @@ Tip: Elgato's keycreator web app can help you make some icons to get started wit
 
 This repo is highly recommended for DCS specific icons: https://github.com/Togg-streamdeck/dcs.
 
-### Sounds
+#### Sounds
 * Use sound files of format `.mp3` or `.wav`
-
-## Programming Stream Deck Profiles
+***
 ### Actions
 Actions are what are triggered when interacting with a Stream Deck button. You can program two actions for each button, one for when the button is pressed and one for when it is released.
 
@@ -50,7 +51,7 @@ There are 4 main action types:
 
 Additionally there is one meta-action which can be applied alongside the main actions.
 * Play Sound - allows sound files to be triggered when the button is pressed. The volume of the sound file playback can also be adjusted.
-
+***
 ### Button displays
 Each button's display can be set to one of the following:
 * Static Text - Display custom text in the colour, font and background colour of your choice.
@@ -59,7 +60,7 @@ Each button's display can be set to one of the following:
 
 #### DCS-BIOS Decoder
 The text and image options are fairly self explanatory but the DCS-BIOS Decoder needs a section to itself. Here you can make the button image reflect what is actually happening in game in DCS and even display real time text from cockpit displays.
-
+***
 ### Layers
 Layers allow you to add additional pages of actions to your profile. In this way the number of actions in a profile can vastly exceed the number of physical buttons your Stream Deck has.
 
