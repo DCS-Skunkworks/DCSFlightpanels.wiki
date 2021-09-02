@@ -18,7 +18,7 @@ Some users want to use the official or other 3rd party Stream Deck software. To 
 e.g. `C:\apps\dcsflightpanels\dcsfp.exe -NoStreamDeck`
 
 ## Programming Stream Deck Profiles
-
+![Stream Deck Programming Interface](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/streamdeck_main_window.jpg)
 ### Profile Assets
 Assets used in DCSFP Stream Deck profiles must be uniquely named.
 #### Images
