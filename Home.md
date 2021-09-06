@@ -9,3 +9,4 @@
 * [Github Issues](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Creating-Github-Issue(s)-(bug-reports---feature-requests))
 * [Project complexity](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Project-complexity)
 * [Emulating a key being pressed down continuously](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Emulating-a-key-being-pressed-down-continuously)
+* [Plugin Support](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Plugin-Support)
