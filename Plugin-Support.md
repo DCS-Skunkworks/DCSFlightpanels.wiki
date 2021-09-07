@@ -9,6 +9,8 @@ There is a sample project located in the DCSFP repo named *SamplePanelEventHandl
 Plugin support must be activated via Options => Settings.
 DCSFP main UI will show all plugins found in a list in the bottom right edge of the UI.
 You can also choose to not have DCSFP send keyboard key events to the Windows API. This is useful if you have a plugin that will do this instead.
+
 ![Plugin information](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/plugininfo.png)
+
 ## Extensions Folder
 Just drop the MEF.dll and your plugin *.dll file into this folder and DCSFP will load it upon startup.
