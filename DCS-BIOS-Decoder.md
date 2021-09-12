@@ -59,7 +59,7 @@ Click Ok to save the rule.
 
 And this rule will check whether the DCS-BIOS value for `ALT_MSL_FT` is equal to `0` and show the text `"We are on the ground!"` if the rule is true.
 
-### Final DCS-BIOS configuration
+### Final DCS-BIOS Decoder configuration
 
 ![DCS-BIOS Encoder Rules Added](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_rules_added.png)
 
