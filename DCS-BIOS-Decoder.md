@@ -32,7 +32,7 @@ You can use a formula to transform the DCS-BIOS value before it is further proce
 
 This `DCS-BIOS Encoder` is configured to show the raw DCS-BIOS value for `ALT_MSL_FT`. It will show this suffixed with "ft".
 
-The actual DCS-BIOS value is held by the placeholder `{dcs-bios}`. To get the marker inserted click `Click to Insert {dcs-bios}` or type it manually.
+The actual DCS-BIOS value is held by the placeholder `{dcs-bios}`. To get the placeholder inserted click `Click to Insert {dcs-bios}` or type it manually.
 
 ## Rule Formatting
 
