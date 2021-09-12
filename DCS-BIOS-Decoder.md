@@ -20,7 +20,7 @@ The `DCS-BIOS Control Type` option declares how the incoming DCS-BIOS value shou
 Depending which type is chosen some functionality will be enabled or disabled.
 
 If DCS-BIOS sends a string type e.g. `"Open" or "Closed" or "Locked"` then `Rule Formatting` is disabled as `Rule Formatting` uses arithmetic operators on the DCS-BIOS value.
-On the other hand, if DCS-BIOS sends a string which contains a number e.g. "1" then that can be converted into a number and thus be used with `Rule Formatting`.
+On the other hand, if DCS-BIOS sends a string which contains a number e.g. `"1"` then that can be converted into a number and thus be used with `Rule Formatting`.
 
 ## Formula
 
@@ -33,3 +33,34 @@ You can use a formula to transform the DCS-BIOS value before it is further proce
 This `DCS-BIOS Encoder` is configured to show the raw DCS-BIOS value for `ALT_MSL_FT`. It will show this suffixed with "ft".
 
 The actual DCS-BIOS value is held by the marker `{dcs-bios}`. To get the marker inserted click `Click to Insert {dcs-bios}` or type it manually.
+
+## Rule Formatting
+
+By setting up rules you can have different outputs depending on what the value of the DCS-BIOS control is. You can have a set of images for each position a cockpit switch has and have them shown as in the cockpit. You can also have different texts associated with DCS-BIOS values.
+
+### Add first rule
+Click here to add new rule.
+
+![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_rules_chosen.png)
+
+![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_encoder_ui_in_the_air.png)
+
+This rule will check whether the DCS-BIOS value for `ALT_MSL_FT` is greater than `0`, if it is then the text `"We are in the air!"` will be shown.
+You could also chose an image to be shown when this rule is true, or text overlaid on an image.
+Note that here we do not show the actual value, only the text.
+
+Click Ok to save the rule.
+
+### Add second rule
+
+![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_encoder_ui_rules_on_the_ground.png)
+
+And this rule will check whether the DCS-BIOS value for `ALT_MSL_FT` is equal to `0` and show the text `"We are on the ground!"` if the rule is true.
+
+### Final DCS-BIOS configuration
+
+![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_rules_added.png)
+
+Here both rules are now listed and it clearly states the condition and output for each rule.
+
+Click `Ok` to save the DCS-BIOS Decoder configuration.
