@@ -30,7 +30,9 @@ You can use a formula to transform the DCS-BIOS value before it is further proce
 
 ![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_raw.png)
 
-This `DCS-BIOS Encoder` is configured to show the raw DCS-BIOS value for `ALT_MSL_FT`. It will show this suffixed with "ft".
+This `DCS-BIOS Decoder` is configured to show the raw DCS-BIOS value for `ALT_MSL_FT`. It will show this suffixed with "ft".
+
+So if the value from DCS-BIOS is `20000` the button will show `20000 ft`.
 
 The actual DCS-BIOS value is held by the placeholder `{dcs-bios}`. To get the placeholder inserted click `Click to Insert {dcs-bios}` or type it manually.
 
