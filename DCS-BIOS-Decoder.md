@@ -24,7 +24,7 @@ On the other hand, if DCS-BIOS sends a string which contains a number e.g. `"1"`
 
 ## Formula
 
-You can use a formula to transform the DCS-BIOS value before it is further process by the DCS-BIOS Decoder.
+You can use a formula to transform the DCS-BIOS value before it is further processed by the DCS-BIOS Decoder.
 
 ## Raw Decoding Example
 
