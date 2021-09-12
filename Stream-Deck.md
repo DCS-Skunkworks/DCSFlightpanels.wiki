@@ -59,7 +59,9 @@ Each button's display can be set to one of the following:
 * Image - Displays a chosen static image.
 
 #### DCS-BIOS Decoder
-The text and image options are fairly self explanatory but the DCS-BIOS Decoder needs a section to itself. Here you can make the button image reflect what is actually happening in game in DCS and even display real time text from cockpit displays.
+Here you can make the button image reflect what is actually happening in game in DCS and even display real time text from cockpit displays.
+
+For more details, go to the [DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Decoder) wiki page.
 ***
 ### Layers
 Layers allow you to add additional pages of actions to your profile. In this way the number of actions in a profile can vastly exceed the number of physical buttons your Stream Deck has.
