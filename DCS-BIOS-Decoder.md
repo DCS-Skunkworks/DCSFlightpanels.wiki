@@ -20,7 +20,7 @@ The `DCS-BIOS Control Type` option declares how the incoming DCS-BIOS value shou
 Depending which type is chosen some functionality will be enabled or disabled.
 
 If DCS-BIOS sends a string type e.g. `"Open" or "Closed" or "Locked"` then `Rule Formatting` is disabled as `Rule Formatting` uses arithmetic operators on the DCS-BIOS value.
-On the other hand, if DCS-BIOS sends a string which contains a number e.g. `"1"` then that can be converted into a number and thus be used with `Rule Formatting`.
+On the other hand, if DCS-BIOS sends a string which always(!) contains a number e.g. `"1"` then that can be converted into a number and thus be used with `Rule Formatting`.
 
 ## Formula
 
