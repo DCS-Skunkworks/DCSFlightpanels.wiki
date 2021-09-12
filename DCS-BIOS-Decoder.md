@@ -43,7 +43,7 @@ Click here to add new rule.
 
 ![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_rules_chosen.png)
 
-![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_encoder_ui_in_the_air.png)
+![DCS-BIOS Encoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_encoder_ui_in_the_air.png)
 
 This rule will check whether the DCS-BIOS value for `ALT_MSL_FT` is greater than `0`, if it is then the text `"We are in the air!"` will be shown.
 You could also chose an image to be shown when this rule is true, or text overlaid on an image.
@@ -53,14 +53,19 @@ Click Ok to save the rule.
 
 ### Add second rule
 
-![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_encoder_ui_rules_on_the_ground.png)
+![DCS-BIOS Encoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_encoder_ui_rules_on_the_ground.png)
 
 And this rule will check whether the DCS-BIOS value for `ALT_MSL_FT` is equal to `0` and show the text `"We are on the ground!"` if the rule is true.
 
 ### Final DCS-BIOS configuration
 
-![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_rules_added.png)
+![DCS-BIOS Encoder Rules Added](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_rules_added.png)
 
 Here both rules are now listed and it clearly states the condition and output for each rule.
 
 Click `Ok` to save the DCS-BIOS Decoder configuration.
+
+Then click `Accept Changes` and save the profile. 
+
+It should now look like this.
+![DCS-BIOS Decoder Added](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_sd_ui_added.png)
