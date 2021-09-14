@@ -19,12 +19,15 @@ The `DCS-BIOS Control Type` option declares how the incoming DCS-BIOS value shou
 
 ![DCS-BIOS Decoder](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcs_bios_decoder_ui_datatypes.png)
 
-Depending which type is chosen some functionality will be enabled or disabled.
+Depending which type is chosen some functionality will be enabled or disabled. Particularly `Rule Formatting` and `Formulas` perform arithmetic functions so can only operate with numbers.
 
-If DCS-BIOS sends a string type e.g. `"Open" or "Closed" or "Locked"` then `Rule Formatting` is disabled as `Rule Formatting` uses arithmetic operators on the DCS-BIOS value.
-On the other hand, if DCS-BIOS sends a string which always(!) contains a number e.g. `"1"` then that can be converted into a number and thus be used with `Rule Formatting`.
+If DCS-BIOS sends an integer type all options will be available.
 
-## Formula
+If DCS-BIOS sends a string type e.g. `"Open" or "Closed" or "Locked"` then `Rule Formatting` and `Formulas` will be disabled.
+
+If DCS-BIOS sends a string which is **always** a string representation of a number e.g. `"1"` then that can be converted into a number by selecting the check box and thus can be used with `Rule Formatting` and formulas. Be careful though as using this with strings that are not numbers can cause errors.
+
+## Formulas
 
 You can use a formula to transform the DCS-BIOS value before it is further processed by the DCS-BIOS Decoder.
 
