@@ -1,8 +1,10 @@
 # DCS-BIOS Decoder (Stream Deck & DCS-BIOS)
-## Enables Stream Deck to show different images, texts based on current DCS-BIOS value
-The function "decodes" DCS-BIOS values and produces different output based on user's settings.
+This function enables Stream Deck to show different button images and display dynamic text based on current DCS-BIOS values.
+Additionally it provides the option to "decode" DCS-BIOS values, apply mathematical transformations and produce custom output based on user defined formulas.
 
-To see how it looks like see this video (first 5 minutes). https://youtu.be/lgTJa-NUnM8?t=573
+Take a look at this video (the link is timestamped the next few minutes shows off the feature) for a great example of this feature in action. https://youtu.be/lgTJa-NUnM8?t=573
+
+You'll notice the images on the buttons are automatically synced with the actual status of the buttons and switches in game which unleashes the real power of the Stream Deck.
 
 ## Getting started
 Select a Stream Deck Button and choose DCS-BIOS Decoder.
