@@ -11,8 +11,10 @@ https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Source/SamplePane
 
 ## Settings
 Plugin support must be activated via Options => Settings.
-DCSFP main UI will show all plugins found in a list in the bottom right edge of the UI.
+DCSFP main UI will show all plugins found under the menu `Plugins` and also information in the bottom right edge of the UI.
 You can also choose to not have DCSFP send keyboard key events to the Windows API. This is useful if you have a plugin that will do this instead.
+
+![Plugin Menu](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/pluginmenu.png)
 
 ![Plugin information](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/plugininfo.png)
 
