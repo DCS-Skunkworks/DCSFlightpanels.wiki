@@ -25,7 +25,7 @@ If DCS-BIOS sends an integer type all options will be available.
 
 If DCS-BIOS sends a string type e.g. `"Open" or "Closed" or "Locked"` then `Rule Formatting` and `Formulas` will be disabled.
 
-If DCS-BIOS sends a string which is **always** a string representation of a number e.g. `"1"` then that can be converted into a number by selecting the check box and thus can be used with `Rule Formatting` and formulas. Be careful though as using this with strings that are not numbers can cause errors.
+If DCS-BIOS sends a string which is **always** a string representation of a number e.g. `"1"` then that can be converted into a number by selecting the check box and thus can be used with `Rule Formatting` and `formulas`. Be careful though as using this with strings that are not numbers can cause errors.
 
 ## Formulas
 
