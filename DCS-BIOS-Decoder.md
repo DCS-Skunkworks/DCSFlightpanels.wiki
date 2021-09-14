@@ -25,7 +25,7 @@ If DCS-BIOS sends an integer type all options will be available.
 
 If DCS-BIOS sends a string type e.g. `"Open" or "Closed" or "Locked"` then `Rule Formatting` and `Formulas` will be disabled.
 
-If DCS-BIOS sends a string which is **always** a string representation of a number e.g. `"1"` then that can be converted into a number by selecting the check box and thus can be used with `Rule Formatting` and `formulas`. Be careful though as using this with strings that are not numbers can cause errors.
+If DCS-BIOS sends a string which is **always** a string representation of a number e.g. `"1"` then that can be converted into a number by selecting the check box and thus can be used with `Rule Formatting` and `Formulas`. Be careful though as using this with strings that are not numbers can cause errors.
 
 ## Formulas
 
@@ -43,7 +43,7 @@ The actual DCS-BIOS value is held by the placeholder `{dcs-bios}`. To get the pl
 
 ## Rule Formatting
 
-By setting up rules you can have different outputs depending on what the value of the DCS-BIOS control is. You can have a set of images for each position a cockpit switch has and have them shown as in the cockpit. You can also have different texts associated with DCS-BIOS values.
+By setting up rules you can have different outputs depending on what the value of the DCS-BIOS value is. You can have a set of images for each position a cockpit switch has and have them shown as in the cockpit. You can also have different text associated with DCS-BIOS values or a combination of the two with text overlays on custom images.
 
 ### Add first rule
 Click here to add new rule.
