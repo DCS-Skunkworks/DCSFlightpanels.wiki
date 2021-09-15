@@ -10,3 +10,6 @@
 * [Project complexity](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Project-complexity)
 * [Emulating a key being pressed down continuously](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Emulating-a-key-being-pressed-down-continuously)
 * [Plugin Support](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Plugin-Support)
+
+
+![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/wiki_main_image.png)
