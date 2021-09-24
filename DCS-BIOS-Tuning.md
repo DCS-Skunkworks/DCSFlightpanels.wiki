@@ -1,7 +1,7 @@
 # **Tuning the Performance of DCS-BIOS**
 ***
 ## Used Modules
-Open the BIOS.lua _(for stable DCS found on this path: C:\Users\"USER"\Saved Games\DCS\Scripts\DCS-BIOS)_ with an editor like Notepad or Notepad++
+Open the BIOS.lua _(for stable DCS found on this path: C:\Users\ "USER" \Saved Games\DCS\Scripts\DCS-BIOS)_ with an editor like Notepad or Notepad++
 
 Now you see between the lines: `---Modules Start---` and `---Modules End---` the loading scripts for every plane.
 
