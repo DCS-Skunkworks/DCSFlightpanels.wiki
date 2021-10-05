@@ -17,5 +17,5 @@ Latest DCS-BIOS version from [FSF]Ian.
 - Easier Install (EXE installer)
 - Web Frontend
 
--no New Airplanes
--not all Modules can be Updated
+- no New Airplanes
+- not all Modules can be Updated
