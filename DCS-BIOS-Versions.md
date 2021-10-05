@@ -16,3 +16,6 @@ _(expect Errors and start a Flight before Programming, to update the json Files)
 Latest DCS-BIOS version from [FSF]Ian.
 - Easier Install (EXE installer)
 - Web Frontend
+
+-no New Airplanes
+-not all Modules can be Updated
