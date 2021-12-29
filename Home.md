@@ -13,3 +13,8 @@
 
 
 ![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/wiki_main_image.png)
+![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/pz70.png)
+![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/pz69.png)
+![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/bip.png)
+![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/sdmini.png)
+![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/sd.png)
