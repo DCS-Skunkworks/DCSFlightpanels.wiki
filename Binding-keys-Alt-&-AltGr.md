@@ -10,6 +10,6 @@ Keyboard : Alt Gr <br>
 DCS : RAlt <br>
 DCSFP : RMENU <br>
 
-Pressing Alt in DCSFP will produce "RMENU + LCONTROL + <whatever key>".
+Pressing Alt Gr in DCSFP will produce "RMENU + LCONTROL + <whatever key>".
 ### Workaround
 Edit your profile and remove "LCONTROL" including the redundant "+" sign.
