@@ -1,5 +1,7 @@
 # Alt & Alt Gr
 
+**These issues have been fixed. This page is kept for back reference.**
+
 ## Problem #1 Alt key
 Pressing Alt in DCSFP will produce "LMENU +", further pressed keys will not show.
 ### Workaround
