@@ -1,3 +1,3 @@
-here you find an updated and extended BIOS Library:
+Here you find an updated and extended BIOS Library:
 
-https://github.com/talbotmcinnis/dcs-bios-arduino-library
+https://github.com/DCSFlightpanels/dcs-bios-arduino-library/releases
