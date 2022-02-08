@@ -17,8 +17,6 @@ _There are some instances where there will be conflicts between BIOS and other c
 
     local Tacviewlfs=require('lfs');dofile(Tacviewlfs.writedir()..'Scripts/TacviewGameExport.lua')
 
-    pcall(function() local dcsSr=require('lfs');dofile(dcsSr.writedir()..[[Mods\Services\DCS-SRS\Scripts\DCS-SimpleRadioStandalone.lua]]); end,nil);
-
 ***
 ## **BIOS Side**
 
