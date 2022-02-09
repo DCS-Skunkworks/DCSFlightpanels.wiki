@@ -1,5 +1,7 @@
 # DCS-BIOS Flightpanels fork
 
+"Active maintained and uptodate"
+
 _this is based on the older 0.7 versions of the original DCS-BIOS from [FSF]Ian._
 
 ## There a 2 release states:
