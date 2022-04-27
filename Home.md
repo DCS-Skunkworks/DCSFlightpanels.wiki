@@ -9,7 +9,7 @@
 * [Project complexity](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Project-complexity)
 * [Key Emulation (pressing keyboard keys)](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Key-Emulation-(pressing-keyboard-keys))
 * [Plugin Support](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Plugin-Support)
-
+* [Using existing profile](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Using-already-existing-profile-(DCSFlightpanels-Profiles))
 
 ![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/wiki_main_image.png)
 ![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/pz70.png)
