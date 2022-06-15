@@ -18,7 +18,7 @@ _There are some instances where there will be conflicts between BIOS and other c
     local Tacviewlfs=require('lfs');dofile(Tacviewlfs.writedir()..'Scripts/TacviewGameExport.lua')
 
 ***
-## **BIOS Side**
+## **DCS-BIOS Side**
 
 * If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry _(see above)_ and use the latest Version of
 Raygun.
@@ -34,6 +34,8 @@ after you start an flight and take control of the airplane, all files should rew
 
 * Hamachi can make Problems with BIOS. You can send commands but not receive Data.
   Disable the Hamachi interface in the windows network adapters and it should work.
+
+* If CTRL-Ref Page works but you still don't get data to DCSFP you might need to [change the IP for the DCS-BIOS UDP socket.](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-UDP-Communications)
 
 ***
 ## **DCSFlightpanel Side**
