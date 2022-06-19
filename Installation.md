@@ -9,7 +9,10 @@
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCS-BIOS_x.x.xx.zip.
     * Unzip DCS-BIOS into a temporary location.
-    * Open DCS Script folder `[drive:\Users\<username>\Saved Games\DCS\Scripts]` or `[drive:\Users\<username>\Saved Games\DCS.openbeta\Scripts]`. Create it if it doesn't exist.
+    * Open DCS Script folder:
+      * **Steam** _All versions_ / **Standalone** _stable_ : `[drive:\Users\<username>\Saved Games\DCS\Scripts]` or 
+      * **Standalone** _Open beta_ : `[drive:\Users\<username>\Saved Games\DCS.openbeta\Scripts]`. 
+      * Create it if it doesn't exist.
     * Copy the folder **DCS-BIOS** and the file **Export.lua** to the DCS scripts folder.
   * **Install DCS-BIOS Control Reference Page (CTRL-Ref)**
     * Install Google Chrome or a Chrome based Browser (Vivaldi,...).
