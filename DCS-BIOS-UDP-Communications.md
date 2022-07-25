@@ -16,4 +16,4 @@ The range for the IP address is `239.0.0.0 - 239.255.255.255` and port range is 
 
 **Remember :**
 * DCS-BIOS and DCSFP must have the same IP address and port number
-* Remember that you need to restart the mission in DCS.
+* You need to restart the mission in DCS.
