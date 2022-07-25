@@ -10,5 +10,10 @@ The setting for DCS-BIOS resides in `ProtocolIO.lua`.
 	socket.try(self.conn:sendto(msg, "239.255.50.10", 5010))
 end`
 
+You can try `239.0.0.1` and leave the port unchanged. Doesn't it work try changing the port.
 
-Remember that you need to restart the mission in DCS and you have to change the setting in DCSFP too.
+The range for the IP address is `239.0.0.0 - 239.255.255.255` and port range is `0 - 65535`.
+
+**Remember :**
+* DCS-BIOS and DCSFP must have the same IP address and port number
+* Remember that you need to restart the mission in DCS.
