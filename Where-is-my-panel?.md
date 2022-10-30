@@ -27,3 +27,6 @@ Check the VID and PID. Below are examples of the values used in DCSFP.
 
 
 As can be seen this device is a  "Saitek" (0x6A3) panel of type "Saitek BIP Back Lit Panel" (0xB4E).  
+
+VIDs and PIDs can be searched here :
+[Online device database](https://the-sz.com/products/usbid/)
