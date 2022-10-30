@@ -1,3 +1,6 @@
+
+* [Where is my panel?](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Where-is-my-panel%3F
+)
 * [Installation](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation)
 * [Command line arguments](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Command-line-arguments)
 * [Troubleshooting](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)
