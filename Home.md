@@ -1,9 +1,6 @@
-
-* [Where is my panel?](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Where-is-my-panel%3F
-)
+* [Troubleshooting](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)
 * [Installation](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation)
 * [Command line arguments](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Command-line-arguments)
-* [Troubleshooting](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)
 * [DCS-BIOS Versions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Versions)
 * [DCS BIOS Arduino Library](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS--Arduino-Library)
 * [DCS BIOS Tuning](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Tuning)
