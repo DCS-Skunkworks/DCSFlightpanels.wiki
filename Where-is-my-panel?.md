@@ -3,7 +3,7 @@
 Possible reasons :
 * panel is broken
 * you are not using a powered USB hub
-* manufacturer has updated either Vendor ID (VID) or Product ID (PID)
+* manufacturer has released new panel model having new Product ID (PID)
 * panel is not supported (see homepage for supported panels)
 
 ## Troubleshooting
