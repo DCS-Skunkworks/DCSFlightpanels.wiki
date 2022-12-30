@@ -1,7 +1,7 @@
-## Also check out Paul Marsh's [video on the subject.](https://www.youtube.com/watch?v=ajvZLgPzD0M)
+## Also check out Paul Marsh's [video on the subject.](https://www.youtube.com/watch?v=ajvZLgPzD0M) and [Capt Zeen's formula generator.](http://www.captzeen.com/helios/create_formula.asp)
 
 
-## Listed here are example formulas that can be used to show cockpit data in the Multi Panel.
+## Listed here are example formulas that can be used to show cockpit data in the Multi Panel or Streamdeck.
 
 A-10C
 --------------------------------------------------------------------
