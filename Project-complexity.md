@@ -6,3 +6,5 @@ History has shown over and over again that between updates of a given DCS module
 ### DCSFP
 This project has grown from a simple key emulator for Saitek Pro Flight Panels to using DCS-BIOS, supporting Stream Deck.
 DCSFP project relies on DCS-BIOS (not in pure key emulator mode), two USB/HID libraries for hardware communication (Saitek/Stream Deck). For example an update to the Stream Deck firmware can break the opensource library used for communication.
+
+[Protect your profiles.](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Protect-your-profiles-(*.binding-files))
