@@ -1,5 +1,3 @@
-# DCS-BIOS Control Reference Page
-
 ## What is it?
 
 The short name is CTRL-REF and with it you can see the controls that exists for a certain aircraft. You can also modify the control's value/position, for example extend the flaps or toggle a switch, turn a radio dial.
