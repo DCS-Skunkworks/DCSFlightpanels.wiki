@@ -11,7 +11,7 @@ _There are some instances where there will be conflicts between BIOS and other c
 
     local dcsRg=require('lfs');dofile(dcsRg.writedir()..[[Scripts\DCS-raygun.lua]])
 
-    dofile(lfs.writedir()..[[Scripts\DCS-BIOS\BIOS.lua]])`
+    dofile(lfs.writedir()..[[Scripts\DCS-BIOS\BIOS.lua]])
 
     local vaicomlfs=require('lfs');dofile(vaicomlfs.writedir()..[[Scripts\VAICOMPRO\VAICOMPRO.export.lua]])
 
