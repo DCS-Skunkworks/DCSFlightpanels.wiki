@@ -29,7 +29,7 @@ after you start an flight and take control of the airplane, all files should rew
 * Also test with the **CTRL-Ref** (DCS-BIOS Control Reference Page) that BIOS is working and you can "play" with some switches. 
  [Setting up the Page](https://github.com/DCSFlightpanels/dcs-bios/blob/master/README.adoc#for-setting-up-the-control-reference-page)
 
-* If the master branch not working correct, try to regenerate the Json Files. 
+* If the master branch not working correct, try to redo the Json Files. (See Point 2) 
   Start an flight and take control of any Plane
 
 * Hamachi can make Problems with BIOS. You can send commands but not receive Data.
