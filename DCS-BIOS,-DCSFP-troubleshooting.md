@@ -5,6 +5,13 @@
 ***
 ## **export.lua**
 
+
+**FIRST(!) test with the simplest export.lua, i.e. remove everything else but this line.**
+***
+    dofile(lfs.writedir()..[[Scripts\DCS-BIOS\BIOS.lua]])
+***
+
+
 _There are some instances where there will be conflicts between BIOS and other custom software and to resolve these it is very important to have the **correct order in which the various programs are called from the export.lua**:_
 
     local dcsHl=require('lfs');dofile(dcsHl.writedir()..'Scripts\\Helios\\HeliosExport.lua')
