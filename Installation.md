@@ -1,6 +1,6 @@
 * **DCS-BIOS** is a tool that exports data from DCS simulation engine and also sends commands to the simulator.
 * **DCSFP** (DCSFlightpanels) is a program with which you can configure Logitech's Pro Flight Panels and Stream Deck.
-* **CTRL-Ref** (DCS-BIOS Control Reference Page) is a Chrome Extension - can only be used from Chrome. **It is with this tool you verify that DCS-BIOS works properly. _Use it!_**
+* **CTRL-Ref** (DCS-BIOS Control Reference Page) is a separate program. **It is with this tool you verify that DCS-BIOS works properly. _Use it!_**
 
 * **Installation of DCS-BIOS**
   * **Download**
@@ -14,14 +14,10 @@
       * **Standalone** _Open beta_ : `[drive:\Users\<username>\Saved Games\DCS.openbeta\Scripts]`. 
       * Create it if it doesn't exist.
     * Copy the folder **DCS-BIOS** and the file **Export.lua** to the DCS scripts folder.
-  * **Install DCS-BIOS Control Reference Page (CTRL-Ref)**
-    * Install Google Chrome or a Chrome based Browser (Vivaldi,...).
-    * Activate Developer Mode : copy in the AddressBar `chrome://extensions/`, and move the "Developer mode" slider      in the top right corner.
-    * In the same page, click "Load unpacked extension..." and choose your `"drive:\Users\<username>\Saved Games\DCS\Scripts\DCS-BIOS\doc"` folder.
-    * A new extension `"DCS-BIOS Control Reference Live Preview"` will be visible under "Apps". `chrome://apps/`
+  * **[Install DCS-BIOS Control Reference Page (CTRL-Ref)](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Control-Reference-Page)**
   * **Make sure DCS-BIOS work properly using DCS-BIOS Control Reference Page.**
     * Start a mission in DCS.
-    * Open CTRL-Ref from Apps in Chrome.
+    * Open CTRL-Ref.
     * Choose the correct module in the top drop down box.
     * Choose a familiar control from the drop down that says "Show All".
     * Change the control in the cockpit and verify you see the change in CTRL-Ref. Change the control from CTRL-Ref and verify you see the change in the cockpit.
