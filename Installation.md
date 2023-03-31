@@ -9,7 +9,8 @@
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCS-BIOS_x.x.xx.zip.
     * Unzip DCS-BIOS into a temporary location.
-    * Open DCS Script folder:
+    * Open DCS Script folder :
+      * To quickly access your user folder paste %USERPROFILE% into File Explorer and press Enter.
       * **Steam** _All versions_ / **Standalone** _stable_ : `[drive:\Users\<username>\Saved Games\DCS\Scripts]` or 
       * **Standalone** _Open beta_ : `[drive:\Users\<username>\Saved Games\DCS.openbeta\Scripts]`. 
       * Create it if it doesn't exist.
