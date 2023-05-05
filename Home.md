@@ -1,3 +1,4 @@
+* [What do I download?](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/What-do-I-download%3F)
 * [Troubleshooting](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Troubleshooting)
 * [Installation](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation)
 * [Command line arguments](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Command-line-arguments)
