@@ -13,7 +13,7 @@ There are different downloads depending on whether you are using _DCS Official R
 
 ## DCS Official Release
 Download latest official DCS-BIOS release. 
-* Go to DCS-BIOS main page and click _Releases_.
+* Go to DCS-BIOS main page and click [Releases](https://github.com/DCSFlightpanels/dcs-bios/releases).
 * Download the zip file containing all the necessary files.
 * [Follow the installation instructions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation).
 ![Wiki Image](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/download_stable_dcsbios_1.png)
@@ -22,7 +22,7 @@ Download latest official DCS-BIOS release.
 
 ## DCS openbeta
 Download _master branch_ source code. 
-* Go to DCS-BIOS main page and click _Code_.
+* Go to DCS-BIOS [main page](https://github.com/DCSFlightpanels/dcs-bios) and click _Code_.
 * Click _Download ZIP_ containing all the necessary files.
 * [Follow the installation instructions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation).
 ![Wiki Image](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/download_openbeta_dcsbios_1.png)
@@ -36,7 +36,7 @@ If the scripts folder does not exist then create it. The folder should look like
 
 # DCSFlightpanels
 Download latest DCSFlightpanels release. 
-* Go to DCSFlightpanels main page and click _Releases_.
+* Go to DCSFlightpanels [main page](https://github.com/DCSFlightpanels/DCSFlightpanels) and click [Releases](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
 * Download the zip file containing all the necessary files.
 * [Follow the installation instructions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation).
 
