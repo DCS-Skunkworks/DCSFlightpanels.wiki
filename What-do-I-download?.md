@@ -1,12 +1,13 @@
-# DCS-BIOS
-There are different downloads depending on whether you are using _DCS Official Release_ or _openbeta_.
-
 * [DCS Official Release](#dcs-official-release)
 * [DCS openbeta](#dcs-openbeta)
 * [DCS Script Folder](#dcs-script-folder)
 * [DCSFlightpanels](#dcsflightpanels)
 
 
+
+
+# DCS-BIOS
+There are different downloads depending on whether you are using _DCS Official Release_ or _openbeta_.
 
 
 
