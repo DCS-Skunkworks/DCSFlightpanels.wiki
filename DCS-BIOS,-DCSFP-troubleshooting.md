@@ -19,16 +19,18 @@ _There are some instances where there will be conflicts between BIOS and other c
     local dcsRg=require('lfs');dofile(dcsRg.writedir()..[[Scripts\DCS-raygun.lua]])
 
     dofile(lfs.writedir()..[[Scripts\Export_BEH_Motion_Cls.lua]])
+
+    dofile(lfs.writedir()..[[Scripts\DCS-BIOS\BIOS.lua]])
    
     dofile(lfs.writedir()..[[Scripts\SimShaker-export-core\ExportCore.lua]])
     
     local SimShakerlfs=require('lfs'); dofile(SimShakerlfs.writedir()..'Scripts/SimShaker.lua')
 
-    dofile(lfs.writedir()..[[Scripts\DCS-BIOS\BIOS.lua]])
-
     local vaicomlfs=require('lfs');dofile(vaicomlfs.writedir()..[[Scripts\VAICOMPRO\VAICOMPRO.export.lua]])
 
     local Tacviewlfs=require('lfs');dofile(Tacviewlfs.writedir()..'Scripts/TacviewGameExport.lua')
+
+    dofile(lfs.writedir()..[[Scripts\Helios\HeliosExport16.lua]])
 
     pcall(function() local dcsSr=require('lfs');dofile(dcsSr.writedir()..[[Mods\Services\DCS-SRS\Scripts\DCS-SimpleRadioStandalone.lua]]); end,nil);
 
