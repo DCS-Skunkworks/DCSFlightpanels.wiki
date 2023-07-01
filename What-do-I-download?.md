@@ -1,7 +1,18 @@
+![Wiki Image](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/various_usages.png)
+
+The downloads provided are **DCS-BIOS** and/or **DCSFlightpanels (DCSFP)**. Look at the image above to find the usage you are looking for.
+
+The links below explains the differences between the various downloads.
+
+
+
+
 * [DCS Official Release](#dcs-official-release)
 * [DCS openbeta](#dcs-openbeta)
 * [DCS Script Folder](#dcs-script-folder)
 * [DCSFlightpanels](#dcsflightpanels)
+
+
 
 
 
