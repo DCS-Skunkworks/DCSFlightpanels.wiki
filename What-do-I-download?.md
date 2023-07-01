@@ -7,8 +7,8 @@ The links below explains the differences between the various downloads.
 
 
 
-* [DCS-BIOS Official Release](#dcs-official-release)
-* [DCS-BIOS openbeta](#dcs-openbeta)
+* [DCS-BIOS for DCS Official Release](#dcs-official-release)
+* [DCS-BIOS for DCS openbeta](#dcs-openbeta)
 * [DCS Script Folder](#dcs-script-folder)
 * [DCSFlightpanels](#dcsflightpanels)
 
