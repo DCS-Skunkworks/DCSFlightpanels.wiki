@@ -20,7 +20,7 @@ BORT is a CTRL-REF page that contains all information needed if you are doing Ar
 You will find the latest release [here](https://github.com/charliefoxtwo/Bort/releases).
 
 ### ctrlref.exe
-This is a scaled down version that is included with each DCSFP [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
+Is included with each DCSFP [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
 
 
 These applications do not need any other setting than the path to the DCS-BIOS JSON files. _This assuming that you installed DCS-BIOS in the correct location._
