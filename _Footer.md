@@ -4,4 +4,4 @@
 <br/>
 [Support DCSFP DCS-BIOS](https://www.paypal.me/FPDCSBIOS)
 
-_With your support, we're able to buy needed software/hardware._
+_With your support, we're able to buy software/hardware related to these projects._
