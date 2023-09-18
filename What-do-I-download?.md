@@ -1,3 +1,13 @@
+<br>
+
+## [DCSFlightpanels](#DCSFlightpanels)
+
+## [DCS-BIOS](https://github.com/DCSFlightpanels/dcs-bios/wiki)
+
+![dcsfp_modes](https://github.com/DCSFlightpanels/DCSFlightpanels/assets/10453261/7c9a3874-f1b3-4965-99cd-663c03769ff0)
+
+
+
 # DCSFlightpanels
 Download latest DCSFlightpanels release. 
 * Go to DCSFlightpanels [main page](https://github.com/DCSFlightpanels/DCSFlightpanels) and click [Releases](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
