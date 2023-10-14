@@ -3,3 +3,4 @@
 * [Buttons Actions & Images](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Button-Actions-(Press-Release)-and-Images)
 * [DCS-BIOS Decoder](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/DCS-BIOS-Decoder)
 * [Stream Deck Layers](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Stream-Deck-Layers)
+* [Setting Radio Frequencies](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Setting-Radio-Frequencies)
