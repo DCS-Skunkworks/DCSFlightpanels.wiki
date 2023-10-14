@@ -1,6 +1,6 @@
-[Disabling Stream Deck in DCSFP](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Disabling-Stream-Deck-in-DCSFP)
-[Programming Stream Deck Profiles](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Programming-Stream-Deck-Profiles)
-[Buttons Actions & Images](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Button-Actions-(Press-Release)-and-Images)
+* [Disabling Stream Deck in DCSFP](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Disabling-Stream-Deck-in-DCSFP)
+* [Programming Stream Deck Profiles](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Programming-Stream-Deck-Profiles)
+* [Buttons Actions & Images](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Button-Actions-(Press-Release)-and-Images)
 
 #### DCS-BIOS Decoder
 Here you can make the button image reflect what is actually happening in game in DCS and even display real time text from cockpit displays.
