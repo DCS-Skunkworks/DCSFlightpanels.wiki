@@ -17,7 +17,7 @@ There are currently two alternatives:
 
 ### [BORT](https://github.com/charliefoxtwo/Bort)
 BORT is a CTRL-REF page that contains all information needed if you are doing Arduino programming. It is a fast, lightweight application.
-You will find the latest release [here](https://github.com/charliefoxtwo/Bort/releases).
+You will find the latest release [here](https://github.com/DCS-Skunkworks/Bort/releases).
 
 ### ctrlref.exe
 Is included with each DCSFP [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
