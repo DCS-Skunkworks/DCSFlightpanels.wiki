@@ -4,4 +4,4 @@
 * [DCS-BIOS Decoder](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/DCS-BIOS-Decoder)
 * [Stream Deck Layers](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Stream-Deck-Layers)
 * [Setting Radio Frequencies](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Setting-Radio-Frequencies)
-* [Showing Frequencies](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Showing-Frequency-on-Stream-Deck)
+* [Showing Radio Frequencies](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Showing-Frequency-on-Stream-Deck)
