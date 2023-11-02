@@ -27,4 +27,4 @@ Is included with each DCSFP [release](https://github.com/DCSFlightpanels/DCSFlig
 
 ![ctrlref_screen](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/d546d862-f78c-45d6-b342-7b32d4c82f27)
 
-These applications do not need any other setting than the path to the DCS-BIOS JSON files. _This assuming that you installed DCS-BIOS in the correct location._
+These applications do not need any other setting than the path to the DCS-BIOS JSON files.
