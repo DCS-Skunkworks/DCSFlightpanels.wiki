@@ -5,5 +5,4 @@ When recording an *Open Recording* **do not press multiple keys at the same time
 Each key will then be listed in the text box.
 
 
-
-![Open Recording](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/open_recording3.png)
+![open_recording3](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/e6ada91d-e4fc-4e77-a477-eacfd3635da8)
