@@ -37,13 +37,11 @@
 * **Configure DCSFP**
   * If you are using DCS-BIOS then make sure the setting ```Options => Settings => DCS-BIOS => DCS-BIOS json location``` points to the correct folder. Usually the default setting is correct but if you are using DCS openbeta then you will have to change this.
 
-![DCS-BIOS JSON location](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/jsonlocation.png)
+![jsonlocation](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/215c8b06-a13b-4ae7-961b-315c0c15b153)
 
 * **Successful communication between DCSFP & DCS-BIOS**
 The small cogwheel spins when DCSFP receives data from DCS-BIOS.
 
-
-![DCS-BIOS Connection](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/connection.png)
-
+![connection](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/6dd356a8-920a-454d-87a5-a2be44d18b99)
 
 **If you run into problems you can find troubleshooting help [here](Troubleshooting)**
