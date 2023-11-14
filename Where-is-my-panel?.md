@@ -14,11 +14,10 @@ Now unplug / plugin your device to see if you can see an entry being added remov
 
 If no device is removed / added it is highly likely the panel is broken.
 
-![Windows](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/hids.png)
+![hids](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/120a769d-d7a5-4cd2-b2c3-f70388e02879)
 
 You can also check each existing entries by double clicking on them.
 
-![hids](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/120a769d-d7a5-4cd2-b2c3-f70388e02879)
 
 Check the VID and PID. Below are examples of the values used in DCSFP.
 
