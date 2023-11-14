@@ -5,12 +5,12 @@ Each panel has an unique HID instance ID. With this ID Windows is able to commun
 
 ## 1.
 ### Copy your PanelInstanceID for the specific panel.
-![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcsfp_ui.png)
+![dcsfp_ui](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/8150529c-4466-47ad-85e1-56e0a9373ff5)
 
 ## 2.
 ### After you copy it you will see a confirmation message.
-![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/dcsfp_ui_copied.png)
+![dcsfp_ui_copied](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/94b55051-fcd8-49f1-b1ec-275b5f38ce76)
 
 ## 3.
 ### Then replace the PanelInstanceID in your profile **for the specific panel**.
-![DCSFP UI](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/notepad_paste_instance_id.png)
+![notepad_paste_instance_id](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/23e35189-3f74-4ea3-aec7-f8a877ed6746)
