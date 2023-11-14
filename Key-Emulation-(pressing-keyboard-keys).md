@@ -1,7 +1,7 @@
-* [Selecting Key Emulation API](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Key-Emulation-API)
-* [Emulating a key being pressed down continuously](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Emulating-a-key-being-pressed-down-continuously)
-* [Open Recording](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Open-Recording-for-Key-Presses)
-* [Binding Alt & Alt Gr](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Binding-keys-Alt-&-AltGr)
+* [Selecting Key Emulation API](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Key-Emulation-API)
+* [Emulating a key being pressed down continuously](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Emulating-a-key-being-pressed-down-continuously)
+* [Open Recording](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Open-Recording-for-Key-Presses)
+* [Binding Alt & Alt Gr](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Binding-keys-Alt-&-AltGr)
 
 ## Double Click the textbox or right click and choose "Edit Key Sequence"
 
