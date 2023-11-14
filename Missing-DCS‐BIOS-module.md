@@ -15,4 +15,4 @@ The module will be included in next DCSFP release.
 
 
 
-![modules](https://github.com/DCSFlightpanels/DCSFlightpanels/assets/10453261/57e6619c-097f-4300-8084-fc109e8ae0ff)
+![modules](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/57e6619c-097f-4300-8084-fc109e8ae0ff)
