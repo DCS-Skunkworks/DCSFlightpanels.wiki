@@ -4,7 +4,7 @@
 
 * **Installation of DCS-BIOS**
   * **Download**
-    * Download [DCS-BIOS](https://github.com/DCSFlightpanels/dcs-bios/releases)
+    * Download [DCS-BIOS](https://github.com/DCS-Skunkworks/dcs-bios/releases)
     * Select a release.
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCS-BIOS_x.x.xx.zip.
@@ -15,7 +15,7 @@
       * **Standalone** _Open beta_ : `[drive:\Users\<username>\Saved Games\DCS.openbeta\Scripts]`. 
       * Create it if it doesn't exist.
     * Copy the folder **DCS-BIOS** and the file **Export.lua** to the DCS scripts folder.
-  * **[Install DCS-BIOS Control Reference Page (CTRL-Ref)](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/DCS-BIOS-Control-Reference-Page)**
+  * **[Install DCS-BIOS Control Reference Page (CTRL-Ref)](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/DCS-BIOS-Control-Reference-Page)**
   * **Make sure DCS-BIOS work properly using DCS-BIOS Control Reference Page.**
     * Start a mission in DCS.
     * Open CTRL-Ref.
@@ -28,7 +28,7 @@
     * Paste the new one in
 * **Installation of DCSFP**
   * **Download**
-    * Go to downloads page and select a [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
+    * Go to downloads page and select a [release](https://github.com/DCS-Skunkworks/DCSFlightpanels/releases).
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCSFlightpanels_x64_x.x.xx.zip.
     * Unzip DCSFlightpanels into the folder of your choice. _(Dont use the Documents Folder. Some Anti Virus Programms can/will block it from working)_
