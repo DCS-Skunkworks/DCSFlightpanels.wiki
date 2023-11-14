@@ -7,8 +7,7 @@
 
 You can then either enter a single key stroke or a sequence of key strokes.
 
+![keypress_window](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/e644017a-20fe-4088-ac70-69248e7928d1)
 
-![key press](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/keypress_window.png)
+![keysequence_window](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/a8e74f98-cd06-498d-8ed4-1ed53a4a377b)
 
-
-![key sequence](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/keysequence_window.png)
