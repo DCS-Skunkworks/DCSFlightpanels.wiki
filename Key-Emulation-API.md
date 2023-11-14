@@ -4,4 +4,4 @@ There are two different APIs for creating **key strokes** available in DCSFP. Yo
 
 If you have problems getting key strokes working then you should try changing API.
 
-![API](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/key_api.png)
+![key_api](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/b7634374-0217-4a8e-8b0d-4b9c4008ee84)
