@@ -18,15 +18,14 @@ If no device is removed / added it is highly likely the panel is broken.
 
 You can also check each existing entries by double clicking on them.
 
-![Windows](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/device_instance_path.png)
+![hids](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/120a769d-d7a5-4cd2-b2c3-f70388e02879)
 
 Check the VID and PID. Below are examples of the values used in DCSFP.
 
-![Windows](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/VID.png)
-![Windows](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/PID.png)
+![VID](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/2a95a061-0afb-4a84-994b-d2fed8f941fe)
+![PID](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/ebe0da1b-35a7-4387-baf3-d5a77b1901a9)
 
-
-As can be seen this device is a  "Saitek" (0x6A3) panel of type "Saitek BIP Back Lit Panel" (0xB4E).  
+As can be seen this device is a  ```Saitek``` (0x6A3) panel of type ```Saitek BIP Back Lit Panel``` (0xB4E).  
 
 VIDs and PIDs can be searched here :
 [Online device database](https://the-sz.com/products/usbid/)
