@@ -14,6 +14,6 @@ Download latest DCSFlightpanels release.
 * Download the zip file containing all the necessary files.
 * [Follow the installation instructions](https://github.com/DCSFlightpanels/DCSFlightpanels/wiki/Installation).
 
-![Wiki Image](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/download_dcsfp1.png)
+![Wiki Image](https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/master/Documentation/wiki/download_dcsfp1.png)
 
 ![Wiki Image](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/download_dcsfp2.png)
