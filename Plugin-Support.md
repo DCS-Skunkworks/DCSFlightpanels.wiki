@@ -6,7 +6,8 @@ There is a sample project located in the DCSFP repo named *SamplePanelEventHandl
 *PanelEventHandler1.cs* and *PanelEventHandler1.cs* are sample plugins which shows how the plugin should be made. Remember to reference the MEF project in your plugin.
 
 https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/main/Source/SamplePanelEventHandlerPlugin/PanelEventHandler1.cs
-
+https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/main/Source/SamplePanelEventPlugin1/PanelEventHandler1.cs
+https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/main/Source/SamplePanelEventPlugin2/PanelEventHandler2.cs
 https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/main/Source/SamplePanelEventHandlerPlugin/PanelEventHandler2.cs
 ***
 ## Settings
