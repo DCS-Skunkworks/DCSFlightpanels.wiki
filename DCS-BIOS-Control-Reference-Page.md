@@ -23,7 +23,7 @@ You will find the latest release [here](https://github.com/DCS-Skunkworks/Bort/r
 
 
 ### ctrlref.exe
-Is included with each DCSFP [release](https://github.com/DCSFlightpanels/DCSFlightpanels/releases).
+Is included with each DCSFP [release](https://github.com/DCS-Skunkworks/DCSFlightpanels/releases).
 
 ![ctrlref_screen](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/d546d862-f78c-45d6-b342-7b32d4c82f27)
 
