@@ -1,5 +1,5 @@
 ## Programming Stream Deck Profiles
-![Stream Deck Programming Interface](https://github.com/DCSFlightpanels/DCSFlightpanels/blob/master/Documentation/wiki/streamdeck_main_window.jpg)
+![Stream Deck Programming Interface](https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/master/Documentation/wiki/streamdeck_main_window.jpg)
 ### Profile Assets
 Assets used in DCSFP Stream Deck profiles must be uniquely named.
 #### Images
