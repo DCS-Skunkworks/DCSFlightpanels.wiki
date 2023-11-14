@@ -5,9 +5,9 @@ DCSFP supports plugins. DCSFP sends any panel events together with any keyboard 
 There is a sample project located in the DCSFP repo named *SamplePanelEventHandlerPlugin*.
 *PanelEventHandler1.cs* and *PanelEventHandler1.cs* are sample plugins which shows how the plugin should be made. Remember to reference the MEF project in your plugin.
 
-https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/master/Source/SamplePanelEventHandlerPlugin/PanelEventHandler1.cs
+https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/main/Source/SamplePanelEventHandlerPlugin/PanelEventHandler1.cs
 
-https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/master/Source/SamplePanelEventHandlerPlugin/PanelEventHandler2.cs
+https://github.com/DCS-Skunkworks/DCSFlightpanels/blob/main/Source/SamplePanelEventHandlerPlugin/PanelEventHandler2.cs
 ***
 ## Settings
 Plugin support must be activated via Options => Settings.
