@@ -5,3 +5,4 @@
 * [Stream Deck Layers](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Stream-Deck-Layers)
 * [Setting Radio Frequencies](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Setting-Radio-Frequencies)
 * [Showing Radio Frequencies](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Showing-Frequency-on-Stream-Deck)
+* [Stream Deck Plus +](https://github.com/DCS-Skunkworks/DCSFlightpanels/wiki/Stream-Deck-Plus)
