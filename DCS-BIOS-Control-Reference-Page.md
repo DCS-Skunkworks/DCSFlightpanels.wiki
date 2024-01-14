@@ -25,6 +25,6 @@ You will find the latest release [here](https://github.com/DCS-Skunkworks/Bort/r
 ### ctrlref.exe
 Is included with each DCSFP [release](https://github.com/DCS-Skunkworks/DCSFlightpanels/releases).
 
-![ctrlref_screen](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/d546d862-f78c-45d6-b342-7b32d4c82f27)
+![2024-01-14_110901](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/27201ba0-9a4a-42a4-879c-4b8f239b8695)
 
 These applications do not need any other setting than the path to the DCS-BIOS JSON files.
