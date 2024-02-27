@@ -22,9 +22,11 @@ You will find the latest release [here](https://github.com/DCS-Skunkworks/Bort/r
 ![bort_screen](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/5ffea638-e523-4aa2-aaab-0fd6eb9912b0)
 
 
-### ctrlref.exe
-Is included with each DCSFP [release](https://github.com/DCS-Skunkworks/DCSFlightpanels/releases).
+### BIOSBuddy
+Latest release found [here](https://github.com/DCS-Skunkworks/BIOSBuddy/releases).
 
-![2024-01-14_110901](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/27201ba0-9a4a-42a4-879c-4b8f239b8695)
+![b1](https://github.com/DCS-Skunkworks/DCSFlightpanels/assets/10453261/6027a9c3-d7f0-42ac-94c0-7c6b404a0d07)
+
+
 
 These applications do not need any other setting than the path to the DCS-BIOS JSON files.
